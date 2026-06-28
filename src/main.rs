@@ -1,3 +1,6 @@
+mod guessing_game;
+mod rand_num;
 fn main() {
-    println!("Hello, World!")
+    // guessing_game::guess();
+    rand_num::rand_num();
 }
